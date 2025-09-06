@@ -1,0 +1,217 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "poppins", sans-serif;
+  font-size: 18px;
+  list-style: none;
+}
+
+/* -------------------- header -------------------- */
+header {
+  padding-top: 1.5rem;
+  padding: 15px 150px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  padding: 15px 150px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-bottom: 2rem;
+}
+
+.nav {
+  margin-left: -25rem;
+  display: flex;
+  gap: 5rem;
+  color: red;
+  padding: 15px;
+  font-size: 18px;
+}
+
+.nav a {
+  color: hsl(233, 26%, 24%);
+}
+
+.btn {
+  background-color: hsl(136, 65%, 51%);
+  display: inline-block;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* -------------------- section 1 -------------------- */
+.next {
+  background-color: hsl(0, 0%, 98%);
+  padding: 15px 150px;
+  padding-top: 15rem;
+  font-size: 18px;
+}
+
+.sss {
+  padding-top: -35rem;
+  padding-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.take {
+  padding-bottom: 1.5rem;
+  color: hsl(233, 26%, 24%);
+}
+
+.btns {
+  background-color: hsl(136, 65%, 51%);
+  padding: 10px 20px;
+  display: inline-block;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.ima {
+  margin-left: 60%;
+  width: 40%;
+  margin-top: -32rem;
+}
+
+/* -------------------- SECTION 2 -------------------- */
+.why {
+  padding: 15px 150px;
+  padding-top: 10rem;
+}
+
+.flex {
+  padding-top: 5rem;
+  display: flex;
+  gap: 5rem;
+  padding-bottom: 2rem;
+}
+
+.mod {
+  padding: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* -------------------- SETION 3 -------------------- */
+.late {
+  padding: 15px 150px;
+  background-color: hsl(0, 0%, 98%);
+  padding-bottom: 5rem;
+}
+
+.art {
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+  font-size: 2rem;
+}
+
+.arts {
+  display: flex;
+  gap: 2rem;
+}
+
+.image {
+  border-radius: 5px 5px 0 0;
+}
+
+.robson {
+  background-color: #fff;
+  margin-top: -0.5rem;
+  padding-top: 1.5rem;
+  border-radius: 0 0 5px 5px;
+  padding: 25px;
+  color: #868181;
+}
+
+.pars {
+  padding: 2px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+.par {
+  padding: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* --------------------- footer --------------------- */
+.box {
+  background-color: rgb(37, 37, 39);
+  padding: 15px 150px;
+  display: flex;
+}
+
+.svgs {
+  padding: 20px;
+}
+
+/* -------------------- list -------------------- */
+.list {
+  padding: 20px;
+  margin-left: 15rem;
+}
+
+.lists a {
+  color: #fff;
+}
+
+.lis {
+  padding: 20px;
+  margin-left: 10rem;
+}
+
+.bas {
+  padding-bottom: 1rem;
+}
+
+.lisa a {
+  color: #fff;
+}
+
+.bar {
+  padding-bottom: 1rem;
+}
+
+.reque {
+  margin-left: 25rem;
+  padding: 20px;
+}
+
+.btan {
+  background-color: hsl(136, 65%, 51%);
+  color: #fff;
+  border: none;
+  padding: 16px;
+  font-size: 18px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+/* -------------------- icon -------------------- */
+.icon {
+  padding-top: 5rem;
+  margin-left: -98%;
+  display: flex;
+  gap: 1rem;
+}
+
+.bank {
+  margin-left: 58rem;
+  padding-top: 5.5rem;
+  color: #fff;
+}
